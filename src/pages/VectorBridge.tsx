@@ -65,7 +65,7 @@ const VectorBridge = () => {
             try {
                 const len = bridgeLineRef.current.getTotalLength();
                 if (len > 0) totalLineLenRef.current = len;
-            } catch (_) { }
+            } catch (_) { /* ignore */ }
         }
 
         if (portalInnerRef.current && sectionRef.current) {

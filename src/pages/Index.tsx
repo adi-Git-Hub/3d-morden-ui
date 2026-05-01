@@ -40,7 +40,7 @@ const CursorFollower = () => {
 const BrandLogo = () => (
   <div className="fixed top-6 left-6 md:top-8 md:left-10 z-50 mix-blend-difference">
     <h1 className="font-sans font-black text-2xl md:text-4xl tracking-tighter text-white flex items-start">
-      MAHESH
+      ADITYA
       <span className="text-xs md:text-lg font-medium ml-1 -mt-1 md:-mt-2">®</span>
     </h1>
   </div>
@@ -66,10 +66,10 @@ const AvailabilityBadge = () => (
 
 const SocialStrip = () => {
   const socials = [
-    { label: "GitHub", href: "https://github.com/MAHESHPPAI" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/mahesh-p-pai-b0987b2a8/" },
-    { label: "Instagram", href: "https://www.instagram.com/mahesh_3.14_/" },
-    { label: "Email", href: "mailto:maheshpailinked@gmail.com" },
+    { label: "GitHub", href: "https://github.com/adi-Git-Hub" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/aditya-dev-pande/" },
+    { label: "Instagram", href: "https://www.instagram.com/_aditya_pande_4/" },
+    { label: "Email", href: "mailto:aditya.pande786@gmail.com" },
   ];
   return (
     <motion.div
@@ -137,10 +137,10 @@ const SpinningCTA = () => (
 
 const MobileSocialStrip = () => {
   const socials = [
-    { label: "Github", icon: Github, href: "https://github.com/MAHESHPPAI" },
-    { label: "LinkedIn", icon: Linkedin, href: "https://www.linkedin.com/in/mahesh-p-pai-b0987b2a8/" },
-    { label: "Instagram", icon: Instagram, href: "https://www.instagram.com/mahesh_3.14_/" },
-    { label: "Email", icon: Mail, href: "mailto:maheshpailinked@gmail.com" },
+    { label: "Github", icon: Github, href: "https://github.com/adi-Git-Hub" },
+    { label: "LinkedIn", icon: Linkedin, href: "https://www.linkedin.com/in/aditya-dev-pande/" },
+    { label: "Instagram", icon: Instagram, href: "https://www.instagram.com/_aditya_pande_4/" },
+    { label: "Email", icon: Mail, href: "mailto:aditya.pande786@gmail.com" },
   ];
   return (
     <motion.div

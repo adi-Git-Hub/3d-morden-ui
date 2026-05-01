@@ -1,8 +1,8 @@
-# MAHESH P PAI — Portfolio
+# ADITYA PANDE — Portfolio
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahesh-p-pai-b0987b2a8/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MAHESHPPAI)
-[![Portfolio](https://img.shields.io/badge/Live_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://maheshppai-v1.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-dev-pande/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adi-Git-Hub)
+[![Portfolio](https://img.shields.io/badge/Live_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/adi-Git-Hub)
 
 A high-performance personal portfolio showcasing full-stack engineering expertise, architectural design, and a focus on transforming complex problems into elegant, automated solutions.
 
@@ -56,7 +56,7 @@ src/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/MAHESHPPAI/portfolio-website.git
+   git clone https://github.com/adi-Git-Hub/portfolio-website.git
    cd Portfolio-website
    ```
 
@@ -83,12 +83,12 @@ src/
 
 Let's build something intelligent.
 
-- **Email**: [maheshpailinked@gmail.com](mailto:maheshpailinked@gmail.com)
-- **Instagram**: [_.maheshhhhhh._](https://www.instagram.com/_.maheshhhhhh._/)
+- **Email**: [aditya.pande786@gmail.com](mailto:aditya.pande786@gmail.com)
+- **Instagram**: [_aditya_pande_4](https://www.instagram.com/_aditya_pande_4/)
 - **Availability**: Currently available for freelance and full-time opportunities.
 
 ---
 
 <p align="center">
-  MADE BY MAHESH ® 2026
+  MADE BY ADITYA ® 2026
 </p>

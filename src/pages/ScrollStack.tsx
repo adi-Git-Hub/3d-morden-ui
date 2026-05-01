@@ -47,7 +47,7 @@ const ScrollStack: React.FC<ScrollStackProps> = ({
   const animationFrameRef = useRef<number | null>(null);
   const lenisRef = useRef<Lenis | null>(null);
   const cardsRef = useRef<HTMLElement[]>([]);
-  const lastTransformsRef = useRef(new Map<number, any>());
+  const lastTransformsRef = useRef(new Map<number, unknown>());
   const isUpdatingRef = useRef(false);
 
   const calculateProgress = useCallback((scrollTop: number, start: number, end: number) => {
@@ -129,6 +129,7 @@ const ScrollStack: React.FC<ScrollStackProps> = ({
     });
 
     isUpdatingRef.current = false;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [itemScale, itemStackDistance, stackPosition, scaleEndPosition, baseScale, useWindowScroll, getScrollData, getElementOffset]);
 
   useLayoutEffect(() => {

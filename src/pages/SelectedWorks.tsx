@@ -27,7 +27,7 @@ const projects = [
     title: "OrderEase: Real-time online table food ordering system",
     stack: "React / Firebase / Node.js",
     description: "A real-time restaurant table ordering system that allows customers to place food orders directly from their table while enabling admins to manage menus, waiters, and assign waiters to customers for seamless service coordination.",
-    links: { live: "https://github.com/MAHESHPPAI/OrderEase", code: "#" },
+    links: { live: "https://github.com/adi-Git-Hub/OrderEase", code: "#" },
     image: "./p3.png",
     cta: "View on Github"
   },
@@ -36,7 +36,7 @@ const projects = [
     title: "BusBuddy: Transit Management Logic",
     stack: "React / Firebase / Springboot / ngrok",
     description: "A real-time campus transportation platform that enables students to book seats and track buses live, drivers to stream GPS data during journeys, and transport officers to manage fleet availability, monitoring, and notifications seamlessly.",
-    links: { live: "https://github.com/MAHESHPPAI/Busbuddy-latest", code: "#" },
+    links: { live: "https://github.com/adi-Git-Hub/Busbuddy-latest", code: "#" },
     image: "./p4.png",
     cta: "View on Github"
   },
@@ -341,7 +341,7 @@ const SelectedWorks = () => {
           threadPathRef.current.style.strokeDasharray = `${len}`;
           threadPathRef.current.style.strokeDashoffset = `${len}`;
         }
-      } catch (e) { }
+      } catch (e) { /* ignore */ }
     }
 
     const scrollY = window.scrollY;

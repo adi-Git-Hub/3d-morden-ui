@@ -67,6 +67,7 @@ const SwissItem = ({ value, suffix, label, description }) => {
 
     if (ref.current) observer.observe(ref.current);
     return () => observer.disconnect();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const animate = () => {
